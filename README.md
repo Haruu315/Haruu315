@@ -3,7 +3,7 @@
 **ZEN大学 知能情報社会学部 2年** · TypeScript / Web Application Developer
 
 [![GitHub](https://img.shields.io/badge/GitHub-Haruu315-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/Haruu315)
-[![Live Demos](https://img.shields.io/badge/Live_Demos-2_Apps-1F6FEB?style=flat-square&logo=githubpages&logoColor=white)](#projects)
+[![Live Demos](https://img.shields.io/badge/Live_Demos-2_Apps-1F6FEB?style=flat-square)](#projects)
 
 ---
 
@@ -20,7 +20,7 @@
 
 ### [agent-kakeibo-viewer](https://github.com/Haruu315/agent-kakeibo-viewer) — AIエージェント前提の家計簿システム
 
-[![オンラインデモを試す](https://img.shields.io/badge/%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E3%83%87%E3%83%A2%E3%82%92%E8%A9%A6%E3%81%99-1F6FEB?style=flat-square&logo=githubpages&logoColor=white)](https://haruu315.github.io/agent-kakeibo-viewer/)
+[![オンラインデモを試す](https://img.shields.io/badge/%E2%96%B6_%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E3%83%87%E3%83%A2%E3%82%92%E8%A9%A6%E3%81%99-1F6FEB?style=flat-square)](https://haruu315.github.io/agent-kakeibo-viewer/)
 [![Repository](https://img.shields.io/badge/Repository-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/Haruu315/agent-kakeibo-viewer)
 `Node.js` `外部依存ゼロ` `モバイル PWA`
 
@@ -33,7 +33,7 @@
 
 ### [片道GO！旅行検索アプリ](https://github.com/Haruu315/katamichi-trip-planner)
 
-[![オンラインデモを試す](https://img.shields.io/badge/%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E3%83%87%E3%83%A2%E3%82%92%E8%A9%A6%E3%81%99-1F6FEB?style=flat-square&logo=githubpages&logoColor=white)](https://haruu315.github.io/katamichi-trip-planner/)
+[![オンラインデモを試す](https://img.shields.io/badge/%E2%96%B6_%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E3%83%87%E3%83%A2%E3%82%92%E8%A9%A6%E3%81%99-1F6FEB?style=flat-square)](https://haruu315.github.io/katamichi-trip-planner/)
 [![Repository](https://img.shields.io/badge/Repository-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/Haruu315/katamichi-trip-planner)
 `TypeScript` `React` `Express` `SQLite`
 
